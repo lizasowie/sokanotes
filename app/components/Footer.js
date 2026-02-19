@@ -1,34 +1,92 @@
 "use client";
 
-import { FaGithub, FaLinkedin, FaInstagram, FaTwitter, FaTwitch } from "react-icons/fa";
-import Link from "next/link";
+import {
+  FaInstagram,
+  FaLinkedin,
+  FaGithub,
+  FaEnvelope,
+} from "react-icons/fa";
 
-export default function Footer() {
-  const socials = [
-    { icon: <FaGithub />, link: "https://github.com/lizasowie" },
-    { icon: <FaLinkedin />, link: "https://linkedin.com/in/lisa-sophie-kaisik-9b4873293/" },
-    { icon: <FaInstagram />, link: "https://www.instagram.com/liza.soka" },
-    { icon: <FaTwitch />, link: "https://www.twitch.tv/lizasowie" },
-  ];
-
+export function Footer() {
   return (
-    <footer className="bg-gradient-to-b from-purple-1000 via-white to-purple-100 mt-12">
-      <div className="max-w-4xl mx-auto text-center">
-        <h2 className="text-2xl font-bold text-purple-700 mb-4">Connect with me</h2>
-        <div className="flex justify-center gap-6 mb-6">
-          {socials.map((social, index) => (
-            <Link
-              key={index}
-              href={social.link}
-              target="_blank"
-              className="w-12 h-12 flex items-center justify-center bg-purple-100 text-purple-700 rounded-full shadow-lg transform transition-transform duration-300 hover:scale-110"
+    <footer className="py-32 bg-white">
+      <div className="mx-auto max-w-6xl rounded-3xl bg-white/70 backdrop-blur-xl shadow-2xl border border-purple-300 p-6 md:p-10">
+        
+        {/* Top Row */}
+        <div className="flex flex-col md:flex-row items-center justify-between gap-6">
+          
+          {/* Brand */}
+          <div className="flex items-center gap-2 text-purple-700">
+            <span className="font-semibold text-lg">
+              LizaSoka – Have a good one 💜
+            </span>
+          </div>
+
+          {/* Social Icons */}
+          <div className="flex gap-6 text-purple-600">
+            <a
+              href="https://www.instagram.com/liza.soka/"
+              className="hover:text-purple-800 transition"
+              aria-label="Instagram"
             >
-              {social.icon}
-            </Link>
-          ))}
+              <FaInstagram size={20} />
+            </a>
+            <a
+              href="https://www.linkedin.com/in/lisa-sophie-kaisik-9b4873293/"
+              className="hover:text-purple-800 transition"
+              aria-label="LinkedIn"
+            >
+              <FaLinkedin size={20} />
+            </a>
+            <a
+              href="https://github.com/lizasowie"
+              className="hover:text-purple-800 transition"
+              aria-label="GitHub"
+            >
+              <FaGithub size={20} />
+            </a>
+            <a
+              href="mailto:lizasoka.office@gmail.com"
+              className="hover:text-purple-800 transition"
+              aria-label="Email"
+            >
+              <FaEnvelope size={20} />
+            </a>
+          </div>
         </div>
-        <p className="text-gray-600">© {new Date().getFullYear()} Lisa-Sophie Kaisik. All rights reserved.</p>
-        <p className="text-gray-600">lizasoka.office@gmail.com</p>
+
+        <hr className="border-purple-200 my-8" />
+
+        {/* Main Grid */}
+        <div className="grid grid-cols-1 gap-10 md:grid-cols-4 text-sm text-gray-700">
+          
+          {/* Navigation */}
+          <div>
+            <p className="font-semibold text-purple-700 mb-4">Navigation</p>
+            <ul className="space-y-2">
+              <li><a href="/" className="hover:text-purple-600">Home</a></li>
+            </ul>
+          </div>
+
+          {/* Projects */}
+          <div>
+            <p className="font-semibold text-purple-700 mb-4">Projects</p>
+            follows...
+          </div>
+
+          {/* Substack */}
+          <div>
+            <p className="font-semibold text-purple-700 mb-4">
+              Substack
+            </p>
+            <a href="https://substack.com/@lizasoka"> LizaSoka </a>
+          </div>
+        </div>
+
+        {/* Bottom Note */}
+        <div className="text-center text-xs text-gray-500 mt-10">
+          © {new Date().getFullYear()} LizaSoka. Built with 💜 using Next.js & Tailwind.
+        </div>
       </div>
     </footer>
   );
