@@ -39,7 +39,7 @@ export default function Home() {
           <h3 className="text-3xl font-bold text-gray-800 mb-6">About Me</h3>
           <p className="md:text-xl text-gray-600 mb-4">
             
-            Heyo, mein Name ist Liza, ich studiere Wirtschaftsinformatik an der Universität in Hamburg. In meiner Freizeit spiele ich Fußball beim SV Henstedt Ulzburg und treibe generell gerne Sport.
+            Heyo, mein Name ist Liza, ich studiere Wirtschaftsinformatik an der Universität in Hamburg. Ich spiele Fußball beim SV Henstedt Ulzburg und treibe generell gerne Sport.
             In meiner Freizeit lerne ich meist neue Dinge und möchte diese auf meine eigene Art teilen. 
 
           </p>
